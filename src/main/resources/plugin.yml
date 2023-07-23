@@ -1,0 +1,12 @@
+name: OMLobby
+version: '${project.version}'
+main: gg.om.omlobby.OMLobby
+api-version: 1.18
+authors: [ Michel13xx ]
+website: https://discord.gg/6XMqCWcdfp
+
+commands:
+  setspawn:
+    description: set the local spawnpoint
+  spawn:
+    description: Tp you to the local spawnpoint
